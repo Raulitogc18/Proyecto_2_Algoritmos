@@ -1,0 +1,50 @@
+body {
+
+    font-family: Arial;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+
+    width: 400px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+h1 {
+
+    text-align: center;
+    color: #ff4d6d;
+}
+
+.card {
+
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.compatibilidad {
+
+    color: green;
+    font-weight: bold;
+}
+
+button {
+
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+button:hover {
+
+    opacity: 0.8;
+}
